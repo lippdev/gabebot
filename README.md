@@ -1,6 +1,6 @@
 # GabeBot
 
-O GabeBot é uma barra de diagnóstico para Windows escrita em Rust. Clique na barra no topo do monitor, escolha uma consulta ou digite um pedido como “Quanto de RAM tenho livre?”. O resultado aparece na própria barra.
+O GabeBot é uma barra de diagnóstico para Windows desenvolvida com **Rust + Rune**. Clique na barra no topo do monitor, escolha uma consulta ou digite um pedido como “Quanto de RAM tenho livre?”. O resultado aparece na própria barra.
 
 | Consulta | Resultado |
 | --- | --- |
