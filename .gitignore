@@ -1,0 +1,15 @@
+/target/
+*.exe
+*.msi
+*.dll
+*.sys
+*.msix
+*.appx
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+/.private/
